@@ -12,4 +12,6 @@ Brain Storming
   - Python
   - Approach to TypeScript ?
 
-- ICSE / MSR - Technical paper (2022) 
+- Image to UI (code)
+
+- ICSE / MSR - Technical paper (2022)
